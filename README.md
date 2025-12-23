@@ -1,0 +1,1 @@
+# plantstore-fern-config
